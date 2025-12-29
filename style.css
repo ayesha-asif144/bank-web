@@ -1,0 +1,85 @@
+.container{
+    background-image: linear-gradient(rgb(3, 3, 39));
+    height: 700px;
+    padding: 3px;
+
+    
+}
+#one{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 50px;
+    margin-top: 20px;
+    font-size: 25px;
+}
+span{
+    color: blue;
+}
+ul{
+    display: flex;
+    list-style-type: none;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 200px;
+    font-size: 13px; 
+    cursor: pointer; 
+}
+li{
+    margin-left: 40px;
+    margin-top: -40px;
+}
+#join{
+    margin-left: 500px;
+    border: 1px solid white;
+    border-radius: 13px;
+    padding: 10px 15px;
+}
+#two{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 130px;
+    margin-left:50px ;
+    letter-spacing: 2px;
+    font-size: 40px;
+}
+#three{
+    color: white;
+    margin-left: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+}
+#get{
+    color: white;
+    background-color: rgb(6, 90, 158);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    padding: 12px 10px;
+    margin-left: 50px;
+    margin-top: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+#get:hover{
+    background-color:blue;
+    color:black;
+}
+img{
+    width: 500px;
+    margin-left: 700px;
+    margin-top: -350px;
+}
+#four{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-top: -10px;
+}
+#five{
+    color: white;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: -10px;
+}
